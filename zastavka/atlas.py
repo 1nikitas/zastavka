@@ -51,6 +51,10 @@ font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;f
 #zs *{box-sizing:border-box}
 #zs>*{pointer-events:auto}
 #zs [hidden]{display:none!important}
+/* Название продукта в шапке каталога и подпись об источнике каталога под ним. */
+#zs-source{position:absolute;left:30px;top:76px;font-size:11px;letter-spacing:.02em;color:#8b8c85;text-decoration:none}
+#zs-source:hover{color:#f6f4ef;text-decoration:underline}
+#zs.zs-detail #zs-source{display:none}
 #zs-fab{position:absolute;right:24px;bottom:96px;display:flex;align-items:center;gap:10px;padding:14px 20px;
 border:0;border-radius:999px;background:#f0ce8d;color:#191915;font-family:inherit;font-size:15px;font-weight:650;
 line-height:1;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.5)}
@@ -441,6 +445,12 @@ BRIDGE_JS = r"""
       showPack(j.pack, title, j.zip); loadRecent();
     }, 700);
   };
+  // В шапке стоит название продукта; источник каталога подписан рядом и указан в панели.
+  const wordmark = document.getElementById('wordmark'), origin = document.getElementById('origin');
+  if (wordmark) wordmark.textContent = 'Заставка';
+  if (origin) { origin.title = 'Заставка · на главную'; origin.setAttribute('aria-label', 'Заставка, на главную'); }
+  const retitle = () => { if (document.title.includes('C++ 3D Styles')) document.title = document.title.replace('C++ 3D Styles', 'Заставка'); };
+  retitle(); setInterval(retitle, 500);
   const fit = () => document.documentElement.style.setProperty('--zs-k', Math.max(0.5, (innerWidth - 432) / innerWidth).toFixed(4));
   addEventListener('resize', fit); fit();
   st.item = items.find(x => x.number === 539) || items[0];
@@ -449,5 +459,65 @@ BRIDGE_JS = r"""
   const forced = new URLSearchParams(location.search).has('zastavka');
   setOpen(forced || (saved === null ? innerWidth >= 1100 : saved === '1'), true);
   setInterval(() => { const id = location.hash.slice(1); root.classList.toggle('zs-detail', byId.has(id)); pick(id); syncInline(); }, 250);
+})();
+
+// ---- Русский язык для интерфейса каталога. Переводятся подписи и кнопки; названия и описания стилей остаются как в каталоге.
+(() => {
+  const RU = {'All': 'Все', 'Bookmarks': 'Закладки', 'Filters': 'Фильтры', 'Play all': 'Смотреть все',
+    'Same style, new subject': 'Тот же стиль, другой сюжет', 'Browse as index': 'Показать списком', 'Back to canvas': 'Вернуться к холсту',
+    'Download bookmarks': 'Скачать закладки', 'Restore bookmarks…': 'Восстановить закладки…', 'Get all C++ source': 'Скачать весь исходный код C++',
+    'Keyboard shortcuts': 'Горячие клавиши', 'Download': 'Скачать', 'bookmarks': 'закладки', 'Filter styles': 'Фильтр стилей',
+    'Clear filters': 'Сбросить фильтры', 'Show styles': 'Показать стили', 'Drag to explore': 'Тяните, чтобы осмотреться',
+    'Scroll to zoom': 'Колесо меняет масштаб', 'Group by': 'Группировка', 'Shuffle': 'Перемешать', 'Collection': 'Коллекция',
+    'Find a style': 'Найти стиль', 'Search styles, subjects or numbers': 'Стиль, сюжет или номер', 'Search': 'Поиск',
+    'Clear search': 'Очистить поиск', 'More options': 'Ещё', 'Add bookmarks from a downloaded JSON file': 'Добавить закладки из файла JSON',
+    'Download bookmarks as a JSON file': 'Скачать закладки файлом JSON', 'Bookmark style': 'В закладки', 'Arrange styles': 'Расположение стилей',
+    'Pause motion (Space)': 'Остановить движение (Пробел)', 'Pause motion': 'Остановить движение', 'Enter fullscreen': 'На весь экран',
+    'Fullscreen (F)': 'На весь экран (F)', 'Fullscreen': 'На весь экран', 'Surface': 'Поверхность', 'Globe': 'Глобус', 'Bubbles': 'Пузыри',
+    'Drift': 'Дрейф', 'Shuffle (J)': 'Перемешать (J)', 'Zoom out': 'Отдалить', 'Zoom out (−)': 'Отдалить (−)', 'Fit all (0)': 'Показать всё (0)',
+    'Fit all': 'Показать всё', 'Zoom in': 'Приблизить', 'Zoom in (+)': 'Приблизить (+)', 'All styles': 'Все стили',
+    'Copy recipe': 'Скопировать рецепт', 'Compare': 'Сравнить', 'Index or canvas': 'Список или холст', 'Change surface': 'Сменить поверхность',
+    'Couldn’t play this clip. Check that you extracted the entire library.': 'Не удалось воспроизвести ролик. Проверьте, что каталог распакован целиком.',
+    'Space': 'Пробел', 'Zoom or fit canvas': 'Масштаб или показать всё', 'Previous / next': 'Назад / вперёд', 'Toggle bookmark': 'Закладка',
+    'Play / pause': 'Пуск / пауза', 'Step one frame': 'Шаг на кадр', 'Change speed': 'Скорость', 'Continuous play': 'Непрерывный показ',
+    'Compare with control': 'Сравнить с контрольным', 'Z or scroll': 'Z или колесо', 'View recipe': 'Показать рецепт', 'Back to styles': 'К стилям',
+    'Back to styles (Esc)': 'К стилям (Esc)', 'Copy the recipe for your agent': 'Скопировать рецепт для агента', 'View recipe (I)': 'Показать рецепт (I)',
+    'Close recipe': 'Закрыть рецепт', 'Pause': 'Пауза', 'Play': 'Пуск', 'Frame': 'Кадр', 'Playback speed (R)': 'Скорость (R)', 'Playback speed': 'Скорость',
+    'Continuous play (A)': 'Непрерывный показ (A)', 'Compare the two takes (C)': 'Сравнить два дубля (C)',
+    'Zoom in (Z) · Drag to pan': 'Приблизить (Z) · тяните, чтобы сдвинуть', 'Previous style': 'Предыдущий стиль', 'Previous (←)': 'Назад (←)',
+    'Next style': 'Следующий стиль', 'Next (→)': 'Вперёд (→)', 'Close': 'Закрыть', 'Group and sort styles': 'Группировка и порядок', 'Add': 'Добавить',
+    'Drag to rotate': 'Тяните, чтобы вращать', 'Shake to shuffle': 'Встряхните, чтобы перемешать', 'Recipe': 'Рецепт', 'Form': 'Форма',
+    'Light and camera': 'Свет и камера', 'Timing': 'Ритм'};
+  const RULES = [[/^Frame (\d+)$/, 'Кадр $1'], [/^Show (\d+) styles?$/, 'Показать: $1'], [/^Bookmarks · (\d+)$/, 'Закладки · $1']];
+  const tr = text => {
+    const key = text.trim(); if (!key) return null;
+    if (Object.prototype.hasOwnProperty.call(RU, key)) return text.replace(key, RU[key]);
+    for (const [re, to] of RULES) if (re.test(key)) return text.replace(key, key.replace(re, to));
+    if (key.includes(' · ')) {
+      const parts = key.split(' · ');
+      if (parts.some(part => Object.prototype.hasOwnProperty.call(RU, part.trim())))
+        return text.replace(key, parts.map(part => RU[part.trim()] || part).join(' · '));
+    }
+    return null;
+  };
+  const skip = node => { const e = node.nodeType === 1 ? node : node.parentElement; return !e || Boolean(e.closest('#zs, script, style, [contenteditable]')); };
+  const word = node => { const v = tr(node.nodeValue || ''); if (v !== null && v !== node.nodeValue) node.nodeValue = v; };
+  const fix = root => {
+    if (skip(root)) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let node; while ((node = walker.nextNode())) if (!skip(node)) word(node);
+    for (const e of [root, ...root.querySelectorAll('[title],[aria-label],[placeholder]')])
+      for (const name of ['title', 'aria-label', 'placeholder']) {
+        const v = e.getAttribute(name); if (!v) continue;
+        const t = tr(v); if (t !== null && t !== v) e.setAttribute(name, t);
+      }
+  };
+  fix(document.body); document.documentElement.lang = 'ru';
+  new MutationObserver(list => {
+    for (const m of list) {
+      if (m.type === 'characterData') { if (!skip(m.target)) word(m.target); continue; }
+      for (const n of m.addedNodes) { if (n.nodeType === 1) fix(n); else if (n.nodeType === 3 && !skip(n)) word(n); }
+    }
+  }).observe(document.body, {childList: true, subtree: true, characterData: true});
 })();
 """

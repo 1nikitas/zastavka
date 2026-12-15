@@ -1,169 +1,127 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Заставка</title>
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#0e1012;color:#eef1f4;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
-section,header,footer{padding:40px 0}
-header{padding-top:56px}
-h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:0 0 16px}
-h2{font-size:clamp(1.4rem,3.5vw,1.9rem);line-height:1.2;margin:0 0 24px}
-h3{font-size:1.05rem;margin:0 0 8px}
-p{margin:0 0 12px}
-.lead{font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:760px}
-.muted{color:#98a2b0}
-.small{font-size:.875rem}
-img,video{max-width:100%;height:auto;display:block}
-.card{background:#171a1e;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:20px}
-.media{border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;background:#171a1e}
-.media video,.media img{width:100%}
-figure{margin:0}
-figcaption{margin-top:12px;color:#98a2b0;font-size:.95rem}
-.grid{display:grid;gap:16px}
-.g-steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.g-packs{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:24px}
-.g-tiles{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.g-brand{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
-.g-in{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.num{display:inline-block;color:#f0ce8d;font-weight:700;margin-bottom:8px}
-.pack{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.pack img{width:100%}
-.pack div{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1;justify-content:space-between}
-.btn{display:inline-block;background:#f0ce8d;color:#191915;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:14px;align-self:flex-start}
-a{color:#f0ce8d}
-a:focus-visible,.btn:focus-visible,video:focus-visible{outline:3px solid #f0ce8d;outline-offset:3px}
-.btn:focus-visible{outline-color:#eef1f4}
-.tile strong{display:block;font-size:1.25rem;color:#f0ce8d;margin-bottom:6px}
-ul.points{margin:0 0 20px;padding-left:20px}
-ul.points li{margin-bottom:10px}
-pre{background:#171a1e;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px;overflow-x:auto;margin:0 0 16px;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-footer{border-top:1px solid rgba(255,255,255,.1)}
-</style>
-</head>
-<body>
-<header>
-<div class="wrap">
+:root{--bg:#0e1012;--card:#171a1e;--line:rgba(255,255,255,.1);--ink:#eef1f4;--mute:#98a2b0;--gold:#f0ce8d;--dark:#191915;--ok:#8fd9a8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:36px 16px 72px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:clamp(22px,3.4vw,30px);margin:64px 0 8px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 8px}p{margin:0 0 12px}ul{margin:0;padding-left:20px}li{margin:0 0 8px}
+.lead{font-size:clamp(17px,2.2vw,20px);color:#cfd5dc;max-width:62ch}.mute{color:var(--mute);font-size:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 26px}
+.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:650;text-decoration:none;border:1px solid var(--gold)}
+.btn.main{background:var(--gold);color:var(--dark)}.btn.ghost{color:var(--gold)}.btn.plain{border-color:var(--line);color:var(--ink)}
+.btn:hover{filter:brightness(1.08)}a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+video,img{max-width:100%;height:auto;display:block}
+.frame{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#000}
+.frame video{width:100%}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.crit{display:grid;gap:14px;margin-top:18px}
+.crit .card{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px}
+.crit .num{color:var(--gold);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+@media (max-width:760px){.crit .card{grid-template-columns:minmax(0,1fr)}}
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:6px 0 14px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px}.tile b{display:block;color:var(--gold);font-size:20px}
+.tile span{font-size:13px;color:var(--mute)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin-right:6px}
+.tag.fact{color:var(--ok);border-color:rgba(143,217,168,.4)}
+.pack img{border-radius:10px;border:1px solid var(--line);margin-bottom:10px}
+.pack a{color:var(--gold)}
+pre{background:#0a0c0e;border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto;font-size:14px;margin:12px 0}
+.shots{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:18px}
+.shots img{border-radius:14px;border:1px solid var(--line)}
+footer{margin-top:64px;color:var(--mute);font-size:14px}footer a,.mute a{color:#cfd5dc}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main>
+
 <h1>Заставка</h1>
-<p class="lead">Студия брендированных креативов: креатив как рецепт из стиля, пресета бренда и текста. Собирается за секунды в трёх форматах и проверяется по брендбуку. Первый сценарий: заставки и обложки</p>
-<p class="muted small">Работающий прототип. Запускается на своём компьютере, без внешних сервисов</p>
+<p class="lead">Студия брендированных креативов для маркетинга и коммуникаций. Креатив здесь не файл, а рецепт: стиль, пресет бренда и текст. Собирается за секунды в трёх форматах и проверяется по брендбуку.</p>
+<div class="cta">
+  <a class="btn main" href="https://zastavka.clairewhitmore28.chatgpt.site/atlas/">Перейти к решению</a>
+  <a class="btn ghost" href="#criteria">Подробно по критериям</a>
+  <a class="btn plain" href="https://github.com/1nikitas/zastavka">Исходники на GitHub</a>
 </div>
-</header>
+<div class="frame"><video src="demo.mp4" poster="img/cover.jpg" autoplay muted loop playsinline controls></video></div>
+<p class="mute" style="margin-top:10px">Демо, 60 секунд: от проблемы до готового пакета, проверки по брендбуку и плана пилота. Звук включается в плеере.</p>
 
-<main>
-<section>
-<div class="wrap">
-<figure>
-<div class="media">
-<video src="demo.mp4" poster="img/cover.jpg" autoplay muted loop playsinline controls width="1280" height="812">
-Ваш браузер не воспроизводит видео. Файл demo.mp4 лежит рядом со страницей.
-</video>
+<h2>Какие задачи решает</h2>
+<div class="grid">
+  <div class="card"><h3>Креативы потоком</h3><p>Анонсы, дайджесты, рубрики и кампании: меняются текст и дата, бренд держится сам.</p></div>
+  <div class="card"><h3>Три формата из одного брифа</h3><p>Слайд 16:9, сторис 9:16 и пост 1:1 собираются за один проход, заголовок раскладывается под каждый кадр.</p></div>
+  <div class="card"><h3>Бренд под контролем</h3><p>Цвета, логотип и нормы проверки сохраняются в пресете. Команды собирают креативы сами, в границах брендбука.</p></div>
+  <div class="card"><h3>Проверка любых роликов</h3><p>Ролик от подрядчика или из генератора проверяется на палитру бренда и формат тем же контролем.</p></div>
 </div>
-<figcaption>Демо-фильм, 60 секунд: от проблемы до готового пакета, проверки по брендбуку и плана пилота</figcaption>
-</figure>
-</div>
-</section>
 
-<section>
-<div class="wrap">
-<h2>Как это работает</h2>
-<div class="grid g-steps">
-<div class="card"><span class="num">1</span><p>Выберите стиль в каталоге из 630 стилей</p></div>
-<div class="card"><span class="num">2</span><p>Добавьте заголовок и логотип: цвета бренда подберутся из него</p></div>
-<div class="card"><span class="num">3</span><p>Соберите пакет: слайд 16:9, сторис 9:16, пост 1:1</p></div>
-<div class="card"><span class="num">4</span><p>Получите отчёт: фирменная гамма, контраст текста, безопасные зоны, формат и вес файла</p></div>
-</div>
-</div>
-</section>
+<h2 id="criteria">Подробно по критериям оценки</h2>
+<p class="mute">Измеренное и прогноз разделены: <span class="tag fact">измерено</span> получено запуском на одном ноутбуке (Apple M4 Pro), <span class="tag">прогноз</span> ещё предстоит проверить.</p>
+<div class="crit">
 
-<section>
-<div class="wrap">
+  <div class="card"><div><div class="num">Критерий 1</div><h3>Актуальность проблемы</h3></div><ul>
+    <li>Каждому анонсу, дайджесту, ревью и трансляции нужен креатив сразу в трёх форматах и в цветах бренда.</li>
+    <li>Сегодня четыре пути, и у каждого своя цена: дизайнер — очередь; сток — чужая картинка без связи с брендом; внешний генератор — материал уходит за контур, палитра не держится; шаблон — три формата вручную.</li>
+    <li>Ни один путь не проверяет соответствие брендбуку автоматически: это решает глаз согласующего.</li>
+    <li>В банке идей хакатона есть близкие задачи: редактируемые слайды для продуктового ревью и публикация контента для маркетолога и продавца.</li>
+  </ul></div>
+
+  <div class="card"><div><div class="num">Критерий 2</div><h3>Глубина проработки проблемы</h3></div><ul>
+    <li>Кому и что даёт: маркетологу и SMM — креативы кампаний и рубрик; внутренним коммуникациям, HR и обучению — анонсы без заявки дизайнеру; владельцу продукта — обложки в день события; бренд-менеджеру — пресет и нормы вместо ручного согласования; дизайнеру — стили и пресеты вместо потока типовых задач.</li>
+    <li><span class="tag">прогноз</span>Причины проблемы — гипотеза: интервью и пилота не было. План проверки: 5–7 интервью; пилот на 20 реальных анонсах одного подразделения (цель: не меньше 70 % пакетов без правок); слепая сверка автопроверки с бренд-менеджером на 50 роликах (цель: совпадение не ниже 85 %).</li>
+    <li>Ограничения названы прямо: запуском проверены шесть стилей из 630; ролик длится 6 секунд, без звука; установка через терминал; на Linux не запускалось.</li>
+  </ul></div>
+
+  <div class="card"><div><div class="num">Критерий 3</div><h3>Масштабируемость и продуктовый потенциал</h3></div><ul>
+    <li>Идея шире заставок — креатив как код. Рецепт воспроизводится побайтно, правится точечно, размножается под форматы и серии, проверяется автоматически и читается ИИ-агентом.</li>
+    <li>Пресет бренда настраивается один раз и служит любой команде: число команд растёт, нагрузка на дизайнеров нет.</li>
+    <li>Четыре входа в один конвейер: веб-интерфейс, скилл для ИИ-агента, MCP-сервер, командная строка. Серия креативов собирается пачкой по набору брифов.</li>
+    <li><span class="tag">прогноз</span>Куда растёт: загрузка своих референсов, в том числе пачкой; варианты одного брифа для A/B; свои сцены от дизайнеров бренда; согласование и история версий; сервер внутри контура.</li>
+  </ul></div>
+
+  <div class="card"><div><div class="num">Критерий 4</div><h3>Эффективность решения</h3></div><div>
+    <div class="tiles">
+      <div class="tile"><b>20–56 секунд</b><span>пакет из трёх роликов Full HD</span></div>
+      <div class="tile"><b>0 % → 99 %</b><span>фирменная гамма до и после переноса палитры на одном ролике</span></div>
+      <div class="tile"><b>1,96 при норме 4,5</b><span>дефект контраста пойман проверкой; генератор теперь исправляет его сам</span></div>
+      <div class="tile"><b>0</b><span>обращений к внешним сервисам при сборке</span></div>
+    </div>
+    <p><span class="tag fact">измерено</span>Шесть брифов с разными стилями и палитрами прошли проверку по брендбуку.</p>
+    <p><span class="tag">прогноз</span>Экономия в месяц = N × (T_сейчас − T_заставка) × P. Допущения, не данные: T_заставка около 5 минут с диалогом, T_сейчас больше часа, P не ниже 70 %. При таких допущениях типовой анонс экономит около 40 минут.</p>
+  </div></div>
+
+  <div class="card"><div><div class="num">Критерий 5</div><h3>Качество технической реализации</h3></div><ul>
+    <li><span class="tag fact">измерено</span>40 автотестов и 53 проверки настоящими нажатиями в браузере проходят.</li>
+    <li><span class="tag fact">измерено</span>Две сборки одного брифа дают побайтно одинаковые файлы.</li>
+    <li>Независимое ревью кода нашло 12 дефектов на нетиповых данных; все исправлены, на каждый добавлен тест.</li>
+    <li>Работает целиком: бриф, перенос палитры, титры в безопасной зоне, три формата, проверка по настраиваемым нормам, пресеты, загрузка логотипа, архив пакета.</li>
+  </ul></div>
+</div>
+
 <h2>Примеры пакетов</h2>
-<div class="media"><img src="img/hero.jpg" width="2502" height="762" alt="Четыре пакета заставок в трёх форматах: слайд, сторис и пост"></div>
-<div class="grid g-packs">
-<article class="card pack">
-<img src="packs/demo-day/posters/16x9.png" alt="Обложка пакета «Итоги хакатона агентной разработки»" loading="lazy">
-<div><h3>Итоги хакатона агентной разработки</h3><a class="btn" href="packs/demo-day/index.html">Открыть пакет</a></div>
-</article>
-<article class="card pack">
-<img src="packs/strategy-session/posters/16x9.png" alt="Обложка пакета «Стратегия 2027»" loading="lazy">
-<div><h3>Стратегия 2027</h3><a class="btn" href="packs/strategy-session/index.html">Открыть пакет</a></div>
-</article>
-<article class="card pack">
-<img src="packs/partner-webinar/posters/16x9.png" alt="Обложка пакета «Запускаем новый тариф для малого бизнеса»" loading="lazy">
-<div><h3>Запускаем новый тариф для малого бизнеса</h3><a class="btn" href="packs/partner-webinar/index.html">Открыть пакет</a></div>
-</article>
-<article class="card pack">
-<img src="packs/analyst-school/posters/16x9.png" alt="Обложка пакета «Открываем набор на весенний поток»" loading="lazy">
-<div><h3>Открываем набор на весенний поток</h3><a class="btn" href="packs/analyst-school/index.html">Открыть пакет</a></div>
-</article>
+<img src="img/hero.jpg" alt="Четыре пакета заставок, каждый в трёх форматах кадра" style="border-radius:16px;border:1px solid var(--line);margin-top:14px">
+<div class="grid">
+  <div class="card pack"><img src="packs/demo-day/posters/16x9.png" alt="Обложка пакета «Итоги хакатона агентной разработки»"><h3>Итоги хакатона агентной разработки</h3><a href="packs/demo-day/index.html">Открыть пакет</a></div>
+  <div class="card pack"><img src="packs/strategy-session/posters/16x9.png" alt="Обложка пакета «Стратегия 2027»"><h3>Стратегия 2027</h3><a href="packs/strategy-session/index.html">Открыть пакет</a></div>
+  <div class="card pack"><img src="packs/partner-webinar/posters/16x9.png" alt="Обложка пакета «Запускаем новый тариф для малого бизнеса»"><h3>Запускаем новый тариф для малого бизнеса</h3><a href="packs/partner-webinar/index.html">Открыть пакет</a></div>
+  <div class="card pack"><img src="packs/analyst-school/posters/16x9.png" alt="Обложка пакета «Открываем набор на весенний поток»"><h3>Открываем набор на весенний поток</h3><a href="packs/analyst-school/index.html">Открыть пакет</a></div>
 </div>
-</div>
-</section>
 
-<section>
-<div class="wrap">
-<h2>Что измерено</h2>
-<div class="grid g-tiles">
-<div class="card tile"><strong>20–56 секунд</strong>пакет из трёх роликов Full HD</div>
-<div class="card tile"><strong>0 % → 99 %</strong>доля фирменной гаммы до и после переноса палитры на одном ролике</div>
-<div class="card tile"><strong>Побайтно</strong>одинаковые файлы при повторной сборке</div>
-<div class="card tile"><strong>40 и 53</strong>автотестов и проверок нажатиями в браузере</div>
-<div class="card tile"><strong>0</strong>обращений к внешним сервисам при сборке</div>
+<h2>Как выглядит решение</h2>
+<div class="shots">
+  <img src="img/ui.png" alt="Каталог стилей слева, панель «Создать заставку» справа">
+  <img src="img/ui-style.png" alt="Экран стиля с кнопкой «Создать в этом стиле»">
+  <img src="img/ui-pack.png" alt="Готовый пакет: три ролика и отчёт проверки">
+  <img src="img/ui-preset.png" alt="Пресет бренда и нормы проверки в панели">
 </div>
-<p class="muted small" style="margin-top:16px">Замеры сделаны на одном ноутбуке (Apple M4 Pro). Спрос интервью и пилотом не проверялся: прогнозы и план проверки описаны в README</p>
-</div>
-</section>
+<div class="cta" style="margin-top:26px"><a class="btn main" href="https://zastavka.clairewhitmore28.chatgpt.site/atlas/">Перейти к решению</a></div>
 
-<section>
-<div class="wrap">
-<h2>Под свой бренд</h2>
-<div class="grid g-brand">
-<div>
-<ul class="points">
-<li>Пресет бренда: цвета, логотип, рубрика и нормы проверки. Он сохраняется и выбирается из списка.</li>
-<li>Нормы проверки задаются самим брендом.</li>
-<li>С экрана любого стиля можно сразу начать со своим логотипом.</li>
-</ul>
-</div>
-<div class="media"><img src="img/ui-preset.png" alt="Панель пресета бренда: цвета, логотип, рубрика и нормы проверки" loading="lazy"></div>
-<div class="media"><img src="img/ui-style.png" alt="Экран стиля с кнопкой «Создать в этом стиле»" loading="lazy"></div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<h2>Четыре входа в один конвейер</h2>
-<div class="grid g-in">
-<div class="card">Веб-интерфейс</div>
-<div class="card">Скилл для ИИ-агента</div>
-<div class="card">MCP-сервер</div>
-<div class="card">Командная строка</div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<h2>Запуск</h2>
-<pre><code>pip install -r requirements.txt
+<h2>Запуск на своём компьютере</h2>
+<pre>pip install -r requirements.txt
 ./setup.sh --atlas
-python3 zastavka.py ui</code></pre>
-<p>Исходники: <a href="https://github.com/1nikitas/zastavka">https://github.com/1nikitas/zastavka</a></p>
-</div>
-</section>
-</main>
+python3 zastavka.py ui</pre>
+<p class="mute">Полная сборка роликов и все замеры относятся к локальной версии из <a href="https://github.com/1nikitas/zastavka">репозитория</a>. В онлайн-версии предпросмотр упрощён.</p>
 
-<footer>
-<div class="wrap">
-<p class="muted small">Сцены и каталог стилей — открытый проект cpp-3d-styles (лицензия MIT), подключён как зависимость. Продуктовый слой «Заставки»: бриф, перенос палитры, титры, три формата, проверка по брендбуку, пресеты, панель в интерфейсе, скилл, MCP-сервер.</p>
-<p class="small"><a href="https://github.com/petergpt/cpp-3d-styles">cpp-3d-styles на GitHub</a></p>
-</div>
-</footer>
-</body>
-</html>
+<footer>Сцены и каталог стилей — открытый проект <a href="https://github.com/petergpt/cpp-3d-styles">cpp-3d-styles</a> (лицензия MIT), подключён как зависимость. Продуктовый слой «Заставки»: бриф, перенос палитры, титры, три формата, проверка по брендбуку, пресеты, панель в интерфейсе, скилл, MCP-сервер.</footer>
+</main></body></html>
