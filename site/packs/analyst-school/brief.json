@@ -1,0 +1,27 @@
+{
+  "name": "analyst-school",
+  "title": "Открываем набор на весенний поток",
+  "subtitle": "Заявки до 31 января",
+  "kicker": "Школа аналитиков",
+  "palette": [
+    "#6C2BD9",
+    "#F2B705",
+    "#0E7C86"
+  ],
+  "style": null,
+  "query": "бумага геометрия сборка",
+  "formats": [
+    "16x9",
+    "9x16",
+    "1x1"
+  ],
+  "quality": "draft",
+  "frames": 144,
+  "reframe": "native",
+  "focus": 0.5,
+  "depth": 0.35,
+  "logo": null,
+  "font": null,
+  "font_regular": null,
+  "norms": {}
+}

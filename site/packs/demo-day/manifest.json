@@ -1,0 +1,142 @@
+{
+  "tool": {
+    "name": "zastavka",
+    "version": "0.1.0"
+  },
+  "engine": {
+    "project": "cpp-3d-styles",
+    "license": "MIT",
+    "commit": "839fc73"
+  },
+  "created": "2026-12-15T22:34:25+0300",
+  "brief": {
+    "name": "demo-day",
+    "title": "Итоги хакатона агентной разработки",
+    "subtitle": "Церемония награждения · декабрь 2026",
+    "kicker": "Демо-день",
+    "palette": [
+      "#21A038",
+      "#0B8A6F",
+      "#C8F169"
+    ],
+    "style": 539,
+    "query": "",
+    "formats": [
+      "16x9",
+      "9x16",
+      "1x1"
+    ],
+    "quality": "draft",
+    "frames": 144,
+    "reframe": "native",
+    "focus": 0.5,
+    "depth": 0.35,
+    "logo": null,
+    "font": null,
+    "font_regular": null,
+    "norms": {
+      "gamut_pass": 0.85,
+      "hue_tolerance": 25.0,
+      "contrast_pass": 4.5,
+      "max_mb": 25.0
+    }
+  },
+  "style": {
+    "number": 539,
+    "code": "135c",
+    "name": "Mesh gradient abstraction",
+    "poster_frame": 96,
+    "candidates": []
+  },
+  "graded": true,
+  "outputs": {
+    "16x9": {
+      "label": "Слайд, 16:9",
+      "video": "video/16x9.mp4",
+      "poster": "posters/16x9.png",
+      "width": 960,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 3.0,
+      "bytes": 709240,
+      "sha256": "b29010f1e1d00b4d3e797b70b7f9b44143b312ae23f3e84e4de24d36cecda3c7"
+    },
+    "9x16": {
+      "label": "Сторис, 9:16",
+      "video": "video/9x16.mp4",
+      "poster": "posters/9x16.png",
+      "width": 540,
+      "height": 960,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 2.55,
+      "bytes": 547232,
+      "sha256": "75b84ef328f55ceb9d776113892f95b58942ce3df2a0091c3c1aa386cf9c41a4"
+    },
+    "1x1": {
+      "label": "Пост, 1:1",
+      "video": "video/1x1.mp4",
+      "poster": "posters/1x1.png",
+      "width": 540,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.79,
+      "bytes": 393861,
+      "sha256": "4826cf671f76ace33758b80757a8d79de835838bade100cd27a7080011f3defd"
+    }
+  },
+  "extras": {
+    "loop": "video/loop_16x9.mp4",
+    "gif": "video/preview.gif"
+  },
+  "text": {
+    "16x9": {
+      "bbox": [
+        58,
+        212,
+        491,
+        487
+      ],
+      "text": "#0B0F14",
+      "title_px": 57,
+      "scrim": {
+        "alpha": 0.25,
+        "colour": "#FFFFFF"
+      }
+    },
+    "9x16": {
+      "bbox": [
+        40,
+        561,
+        417,
+        803
+      ],
+      "text": "#0B0F14",
+      "title_px": 50,
+      "scrim": null
+    },
+    "1x1": {
+      "bbox": [
+        38,
+        273,
+        378,
+        495
+      ],
+      "text": "#0B0F14",
+      "title_px": 45,
+      "scrim": {
+        "alpha": 0.25,
+        "colour": "#FFFFFF"
+      }
+    }
+  },
+  "timings": {
+    "style_s": 0.0,
+    "grade_s": 0.15,
+    "extras_s": 0.63,
+    "check_s": 0.86,
+    "total_s": 9.24
+  }
+}

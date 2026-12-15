@@ -1,0 +1,14 @@
+{
+  "name": "demo-day",
+  "kicker": "Демо-день",
+  "title": "Итоги хакатона агентной разработки",
+  "subtitle": "Церемония награждения · декабрь 2026",
+  "brand": "brands/green.json",
+  "style": 539,
+  "formats": [
+    "16x9",
+    "9x16",
+    "1x1"
+  ],
+  "quality": "hd"
+}

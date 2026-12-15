@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заставка</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0e1012;color:#eef1f4;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+section,header,footer{padding:40px 0}
+header{padding-top:56px}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:0 0 16px}
+h2{font-size:clamp(1.4rem,3.5vw,1.9rem);line-height:1.2;margin:0 0 24px}
+h3{font-size:1.05rem;margin:0 0 8px}
+p{margin:0 0 12px}
+.lead{font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:760px}
+.muted{color:#98a2b0}
+.small{font-size:.875rem}
+img,video{max-width:100%;height:auto;display:block}
+.card{background:#171a1e;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:20px}
+.media{border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;background:#171a1e}
+.media video,.media img{width:100%}
+figure{margin:0}
+figcaption{margin-top:12px;color:#98a2b0;font-size:.95rem}
+.grid{display:grid;gap:16px}
+.g-steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g-packs{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:24px}
+.g-tiles{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.g-brand{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.g-in{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.num{display:inline-block;color:#f0ce8d;font-weight:700;margin-bottom:8px}
+.pack{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.pack img{width:100%}
+.pack div{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1;justify-content:space-between}
+.btn{display:inline-block;background:#f0ce8d;color:#191915;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:14px;align-self:flex-start}
+a{color:#f0ce8d}
+a:focus-visible,.btn:focus-visible,video:focus-visible{outline:3px solid #f0ce8d;outline-offset:3px}
+.btn:focus-visible{outline-color:#eef1f4}
+.tile strong{display:block;font-size:1.25rem;color:#f0ce8d;margin-bottom:6px}
+ul.points{margin:0 0 20px;padding-left:20px}
+ul.points li{margin-bottom:10px}
+pre{background:#171a1e;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px;overflow-x:auto;margin:0 0 16px;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+footer{border-top:1px solid rgba(255,255,255,.1)}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>Заставка</h1>
+<p class="lead">Бриф → брендированная 3D-заставка для слайда, сторис и поста с автоматической проверкой по брендбуку</p>
+<p class="muted small">Работающий прототип. Запускается на своём компьютере, без внешних сервисов</p>
+</div>
+</header>
+
+<main>
+<section>
+<div class="wrap">
+<figure>
+<div class="media">
+<video src="demo.mp4" poster="img/ui.png" autoplay muted loop playsinline controls width="1280" height="812">
+Ваш браузер не воспроизводит видео. Файл demo.mp4 лежит рядом со страницей.
+</video>
+</div>
+<figcaption>Весь путь за 20 секунд: выбрать стиль, добавить логотип, собрать пакет</figcaption>
+</figure>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Как это работает</h2>
+<div class="grid g-steps">
+<div class="card"><span class="num">1</span><p>Выберите стиль в каталоге из 630 стилей</p></div>
+<div class="card"><span class="num">2</span><p>Добавьте заголовок и логотип: цвета бренда подберутся из него</p></div>
+<div class="card"><span class="num">3</span><p>Соберите пакет: слайд 16:9, сторис 9:16, пост 1:1</p></div>
+<div class="card"><span class="num">4</span><p>Получите отчёт: фирменная гамма, контраст текста, безопасные зоны, формат и вес файла</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Примеры пакетов</h2>
+<div class="media"><img src="img/hero.jpg" width="2502" height="762" alt="Четыре пакета заставок в трёх форматах: слайд, сторис и пост"></div>
+<div class="grid g-packs">
+<article class="card pack">
+<img src="packs/demo-day/posters/16x9.png" alt="Обложка пакета «Итоги хакатона агентной разработки»" loading="lazy">
+<div><h3>Итоги хакатона агентной разработки</h3><a class="btn" href="packs/demo-day/index.html">Открыть пакет</a></div>
+</article>
+<article class="card pack">
+<img src="packs/strategy-session/posters/16x9.png" alt="Обложка пакета «Стратегия 2027»" loading="lazy">
+<div><h3>Стратегия 2027</h3><a class="btn" href="packs/strategy-session/index.html">Открыть пакет</a></div>
+</article>
+<article class="card pack">
+<img src="packs/partner-webinar/posters/16x9.png" alt="Обложка пакета «Запускаем новый тариф для малого бизнеса»" loading="lazy">
+<div><h3>Запускаем новый тариф для малого бизнеса</h3><a class="btn" href="packs/partner-webinar/index.html">Открыть пакет</a></div>
+</article>
+<article class="card pack">
+<img src="packs/analyst-school/posters/16x9.png" alt="Обложка пакета «Открываем набор на весенний поток»" loading="lazy">
+<div><h3>Открываем набор на весенний поток</h3><a class="btn" href="packs/analyst-school/index.html">Открыть пакет</a></div>
+</article>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Что измерено</h2>
+<div class="grid g-tiles">
+<div class="card tile"><strong>20–56 секунд</strong>пакет из трёх роликов Full HD</div>
+<div class="card tile"><strong>0 % → 99 %</strong>доля фирменной гаммы до и после переноса палитры на одном ролике</div>
+<div class="card tile"><strong>Побайтно</strong>одинаковые файлы при повторной сборке</div>
+<div class="card tile"><strong>40 и 53</strong>автотестов и проверок нажатиями в браузере</div>
+<div class="card tile"><strong>0</strong>обращений к внешним сервисам при сборке</div>
+</div>
+<p class="muted small" style="margin-top:16px">Замеры сделаны на одном ноутбуке (Apple M4 Pro). Спрос интервью и пилотом не проверялся: прогнозы и план проверки описаны в README</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Под свой бренд</h2>
+<div class="grid g-brand">
+<div>
+<ul class="points">
+<li>Пресет бренда: цвета, логотип, рубрика и нормы проверки. Он сохраняется и выбирается из списка.</li>
+<li>Нормы проверки задаются самим брендом.</li>
+<li>С экрана любого стиля можно сразу начать со своим логотипом.</li>
+</ul>
+</div>
+<div class="media"><img src="img/ui-preset.png" alt="Панель пресета бренда: цвета, логотип, рубрика и нормы проверки" loading="lazy"></div>
+<div class="media"><img src="img/ui-style.png" alt="Экран стиля с кнопкой «Создать в этом стиле»" loading="lazy"></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Четыре входа в один конвейер</h2>
+<div class="grid g-in">
+<div class="card">Веб-интерфейс</div>
+<div class="card">Скилл для ИИ-агента</div>
+<div class="card">MCP-сервер</div>
+<div class="card">Командная строка</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Запуск</h2>
+<pre><code>pip install -r requirements.txt
+./setup.sh --atlas
+python3 zastavka.py ui</code></pre>
+<p>Исходники: <a href="https://github.com/1nikitas/zastavka">https://github.com/1nikitas/zastavka</a></p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p class="muted small">Сцены и каталог стилей — открытый проект cpp-3d-styles (лицензия MIT), подключён как зависимость. Продуктовый слой «Заставки»: бриф, перенос палитры, титры, три формата, проверка по брендбуку, пресеты, панель в интерфейсе, скилл, MCP-сервер.</p>
+<p class="small"><a href="https://github.com/petergpt/cpp-3d-styles">cpp-3d-styles на GitHub</a></p>
+</div>
+</footer>
+</body>
+</html>

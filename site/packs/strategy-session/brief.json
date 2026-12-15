@@ -1,0 +1,32 @@
+{
+  "name": "strategy-session",
+  "title": "Стратегия 2027",
+  "subtitle": "Сессия руководителей · 21 января",
+  "kicker": "Стратегическая сессия",
+  "palette": [
+    "#21A038",
+    "#0B8A6F",
+    "#C8F169"
+  ],
+  "style": 554,
+  "query": "",
+  "formats": [
+    "16x9",
+    "9x16",
+    "1x1"
+  ],
+  "quality": "draft",
+  "frames": 144,
+  "reframe": "native",
+  "focus": 0.5,
+  "depth": 0.35,
+  "logo": null,
+  "font": null,
+  "font_regular": null,
+  "norms": {
+    "gamut_pass": 0.85,
+    "hue_tolerance": 25.0,
+    "contrast_pass": 4.5,
+    "max_mb": 25.0
+  }
+}

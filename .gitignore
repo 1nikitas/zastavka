@@ -1,0 +1,9 @@
+engine
+.work/
+/packs/
+__pycache__/
+*.pyc
+.DS_Store
+.render-*/
+/atlas/
+/presets/

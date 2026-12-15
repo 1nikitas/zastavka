@@ -1,0 +1,168 @@
+{
+  "tool": {
+    "name": "zastavka",
+    "version": "0.1.0"
+  },
+  "engine": {
+    "project": "cpp-3d-styles",
+    "license": "MIT",
+    "commit": "839fc73"
+  },
+  "created": "2026-12-15T22:34:49+0300",
+  "brief": {
+    "name": "analyst-school",
+    "title": "Открываем набор на весенний поток",
+    "subtitle": "Заявки до 31 января",
+    "kicker": "Школа аналитиков",
+    "palette": [
+      "#6C2BD9",
+      "#F2B705",
+      "#0E7C86"
+    ],
+    "style": null,
+    "query": "бумага геометрия сборка",
+    "formats": [
+      "16x9",
+      "9x16",
+      "1x1"
+    ],
+    "quality": "draft",
+    "frames": 144,
+    "reframe": "native",
+    "focus": 0.5,
+    "depth": 0.35,
+    "logo": null,
+    "font": null,
+    "font_regular": null,
+    "norms": {}
+  },
+  "style": {
+    "number": 459,
+    "code": "34c",
+    "name": "Suprematism",
+    "poster_frame": 69,
+    "candidates": [
+      {
+        "n": 459,
+        "id": "34c",
+        "name": "Suprematism",
+        "title": "The Light End",
+        "family": "Painting",
+        "mood": "Elegant",
+        "signature": "The white ground breaks apart beneath a long black diagonal and releases a square of vermilion."
+      },
+      {
+        "n": 620,
+        "id": "155d",
+        "name": "Folding carton mock-up",
+        "title": "Folding carton mock-up",
+        "family": "Paper",
+        "mood": "Elegant",
+        "signature": "A printed net closes around its contents and a split citrus slice becomes one image across two faces."
+      },
+      {
+        "n": 231,
+        "id": "101b",
+        "name": "Exploded axial drawing",
+        "title": "Nine Reasons to Slip",
+        "family": "Graphics",
+        "mood": "Kinetic",
+        "signature": "Components separate like a parts catalogue while the enlarged cam pair continues turning under load."
+      }
+    ]
+  },
+  "graded": true,
+  "outputs": {
+    "16x9": {
+      "label": "Слайд, 16:9",
+      "video": "video/16x9.mp4",
+      "poster": "posters/16x9.png",
+      "width": 960,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.99,
+      "bytes": 945108,
+      "sha256": "a102eb24845dd61f4d193819c279552efff95cd8d8fd6acfe1fdcad38e616e71"
+    },
+    "9x16": {
+      "label": "Сторис, 9:16",
+      "video": "video/9x16.mp4",
+      "poster": "posters/9x16.png",
+      "width": 540,
+      "height": 960,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 2.21,
+      "bytes": 797064,
+      "sha256": "48a1958e6855056b6995b088ab2aa41e3899cc4f9c39c52fa34ed92ba0372fa0"
+    },
+    "1x1": {
+      "label": "Пост, 1:1",
+      "video": "video/1x1.mp4",
+      "poster": "posters/1x1.png",
+      "width": 540,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.57,
+      "bytes": 525957,
+      "sha256": "02faf16297c7c1af11a5af5cc6a30f4393f49af674b716fc7d10c8a1951966ba"
+    }
+  },
+  "extras": {
+    "loop": "video/loop_16x9.mp4",
+    "gif": "video/preview.gif"
+  },
+  "text": {
+    "16x9": {
+      "bbox": [
+        58,
+        212,
+        500,
+        487
+      ],
+      "text": "#0B0F14",
+      "title_px": 57,
+      "scrim": {
+        "alpha": 0.5,
+        "colour": "#FFFFFF"
+      }
+    },
+    "9x16": {
+      "bbox": [
+        40,
+        561,
+        486,
+        803
+      ],
+      "text": "#0B0F14",
+      "title_px": 50,
+      "scrim": {
+        "alpha": 0.5,
+        "colour": "#FFFFFF"
+      }
+    },
+    "1x1": {
+      "bbox": [
+        38,
+        323,
+        452,
+        495
+      ],
+      "text": "#0B0F14",
+      "title_px": 45,
+      "scrim": {
+        "alpha": 0.5,
+        "colour": "#FFFFFF"
+      }
+    }
+  },
+  "timings": {
+    "style_s": 0.05,
+    "grade_s": 0.12,
+    "extras_s": 0.52,
+    "check_s": 0.98,
+    "total_s": 7.73
+  }
+}

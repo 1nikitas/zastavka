@@ -1,0 +1,14 @@
+{
+  "name": "Пример профиля бренда",
+  "palette": [
+    "#21A038",
+    "#0B8A6F",
+    "#C8F169"
+  ],
+  "norms": {
+    "gamut_pass": 0.85,
+    "hue_tolerance": 25,
+    "contrast_pass": 4.5,
+    "max_mb": 25
+  }
+}

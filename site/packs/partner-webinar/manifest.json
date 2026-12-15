@@ -1,0 +1,139 @@
+{
+  "tool": {
+    "name": "zastavka",
+    "version": "0.1.0"
+  },
+  "engine": {
+    "project": "cpp-3d-styles",
+    "license": "MIT",
+    "commit": "839fc73"
+  },
+  "created": "2026-12-15T22:34:41+0300",
+  "brief": {
+    "name": "partner-webinar",
+    "title": "Запускаем новый тариф для малого бизнеса",
+    "subtitle": "14 февраля, 11:00",
+    "kicker": "Вебинар для партнёров",
+    "palette": [
+      "#2F5BFF",
+      "#7A3CFF"
+    ],
+    "style": 601,
+    "query": "",
+    "formats": [
+      "16x9",
+      "9x16",
+      "1x1"
+    ],
+    "quality": "draft",
+    "frames": 144,
+    "reframe": "native",
+    "focus": 0.5,
+    "depth": 0.35,
+    "logo": null,
+    "font": null,
+    "font_regular": null,
+    "norms": {}
+  },
+  "style": {
+    "number": 601,
+    "code": "151a",
+    "name": "Low-poly landscape",
+    "poster_frame": 71,
+    "candidates": []
+  },
+  "graded": true,
+  "outputs": {
+    "16x9": {
+      "label": "Слайд, 16:9",
+      "video": "video/16x9.mp4",
+      "poster": "posters/16x9.png",
+      "width": 960,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 2.22,
+      "bytes": 1040672,
+      "sha256": "652512c577992279f0e9ffff7c8d7a9492305c2d8734d4e5ba2aa2ea1bc4fc7a"
+    },
+    "9x16": {
+      "label": "Сторис, 9:16",
+      "video": "video/9x16.mp4",
+      "poster": "posters/9x16.png",
+      "width": 540,
+      "height": 960,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 2.59,
+      "bytes": 814634,
+      "sha256": "3b8f5eaa3401489543f03e13d94ab0007455b49b6bf4bdb3002bfb1151a3e686"
+    },
+    "1x1": {
+      "label": "Пост, 1:1",
+      "video": "video/1x1.mp4",
+      "poster": "posters/1x1.png",
+      "width": 540,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.61,
+      "bytes": 576777,
+      "sha256": "305d46b1ebebb924d354a908064366473ccb0e54e8195b0af26c8d8e193d8fe6"
+    }
+  },
+  "extras": {
+    "loop": "video/loop_16x9.mp4",
+    "gif": "video/preview.gif"
+  },
+  "text": {
+    "16x9": {
+      "bbox": [
+        58,
+        231,
+        538,
+        488
+      ],
+      "text": "#FFFFFF",
+      "title_px": 53,
+      "scrim": {
+        "alpha": 0.5,
+        "colour": "#0B0F14"
+      }
+    },
+    "9x16": {
+      "bbox": [
+        40,
+        559,
+        477,
+        803
+      ],
+      "text": "#FFFFFF",
+      "title_px": 50,
+      "scrim": {
+        "alpha": 0.55,
+        "colour": "#0B0F14"
+      }
+    },
+    "1x1": {
+      "bbox": [
+        38,
+        271,
+        445,
+        495
+      ],
+      "text": "#FFFFFF",
+      "title_px": 45,
+      "scrim": {
+        "alpha": 0.55,
+        "colour": "#0B0F14"
+      }
+    }
+  },
+  "timings": {
+    "style_s": 0.0,
+    "grade_s": 0.14,
+    "extras_s": 1.2,
+    "check_s": 1.01,
+    "total_s": 9.03
+  }
+}

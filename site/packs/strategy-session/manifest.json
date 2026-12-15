@@ -1,0 +1,145 @@
+{
+  "tool": {
+    "name": "zastavka",
+    "version": "0.1.0"
+  },
+  "engine": {
+    "project": "cpp-3d-styles",
+    "license": "MIT",
+    "commit": "839fc73"
+  },
+  "created": "2026-12-15T22:34:31+0300",
+  "brief": {
+    "name": "strategy-session",
+    "title": "Стратегия 2027",
+    "subtitle": "Сессия руководителей · 21 января",
+    "kicker": "Стратегическая сессия",
+    "palette": [
+      "#21A038",
+      "#0B8A6F",
+      "#C8F169"
+    ],
+    "style": 554,
+    "query": "",
+    "formats": [
+      "16x9",
+      "9x16",
+      "1x1"
+    ],
+    "quality": "draft",
+    "frames": 144,
+    "reframe": "native",
+    "focus": 0.5,
+    "depth": 0.35,
+    "logo": null,
+    "font": null,
+    "font_regular": null,
+    "norms": {
+      "gamut_pass": 0.85,
+      "hue_tolerance": 25.0,
+      "contrast_pass": 4.5,
+      "max_mb": 25.0
+    }
+  },
+  "style": {
+    "number": 554,
+    "code": "139b",
+    "name": "Lorenz strange attractor",
+    "poster_frame": 66,
+    "candidates": []
+  },
+  "graded": true,
+  "outputs": {
+    "16x9": {
+      "label": "Слайд, 16:9",
+      "video": "video/16x9.mp4",
+      "poster": "posters/16x9.png",
+      "width": 960,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.18,
+      "bytes": 1590708,
+      "sha256": "a2c6414b88a63e29adc1d9bbd6dbd369b9f4c43718497f06b8ecc6fb9db187bc"
+    },
+    "9x16": {
+      "label": "Сторис, 9:16",
+      "video": "video/9x16.mp4",
+      "poster": "posters/9x16.png",
+      "width": 540,
+      "height": 960,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.72,
+      "bytes": 2240738,
+      "sha256": "0044e03ae6646b58792f39a30a87ff156c79ea0ae40d937717c15b911cdf94dd"
+    },
+    "1x1": {
+      "label": "Пост, 1:1",
+      "video": "video/1x1.mp4",
+      "poster": "posters/1x1.png",
+      "width": 540,
+      "height": 540,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 1.23,
+      "bytes": 1433396,
+      "sha256": "5bf4bcf6daf0c4a742f2099488c4c99abbc49e05211d41dabedcae2f624a88c0"
+    }
+  },
+  "extras": {
+    "loop": "video/loop_16x9.mp4",
+    "gif": "video/preview.gif"
+  },
+  "text": {
+    "16x9": {
+      "bbox": [
+        58,
+        338,
+        486,
+        487
+      ],
+      "text": "#FFFFFF",
+      "title_px": 57,
+      "scrim": {
+        "alpha": 0.25,
+        "colour": "#0B0F14"
+      }
+    },
+    "9x16": {
+      "bbox": [
+        40,
+        671,
+        415,
+        803
+      ],
+      "text": "#FFFFFF",
+      "title_px": 50,
+      "scrim": {
+        "alpha": 0.3,
+        "colour": "#0B0F14"
+      }
+    },
+    "1x1": {
+      "bbox": [
+        38,
+        373,
+        376,
+        495
+      ],
+      "text": "#FFFFFF",
+      "title_px": 45,
+      "scrim": {
+        "alpha": 0.3,
+        "colour": "#0B0F14"
+      }
+    }
+  },
+  "timings": {
+    "style_s": 0.0,
+    "grade_s": 0.1,
+    "extras_s": 0.84,
+    "check_s": 1.44,
+    "total_s": 6.76
+  }
+}

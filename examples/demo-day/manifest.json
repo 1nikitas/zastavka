@@ -1,0 +1,136 @@
+{
+  "tool": {
+    "name": "zastavka",
+    "version": "0.1.0"
+  },
+  "engine": {
+    "project": "cpp-3d-styles",
+    "license": "MIT",
+    "commit": "839fc73"
+  },
+  "created": "2026-12-15T20:58:06+0300",
+  "brief": {
+    "name": "demo-day",
+    "title": "Итоги хакатона агентной разработки",
+    "subtitle": "Церемония награждения · декабрь 2026",
+    "kicker": "Демо-день",
+    "palette": [
+      "#21A038",
+      "#0B8A6F",
+      "#C8F169"
+    ],
+    "style": 539,
+    "query": "",
+    "formats": [
+      "16x9",
+      "9x16",
+      "1x1"
+    ],
+    "quality": "hd",
+    "frames": 144,
+    "reframe": "native",
+    "focus": 0.5,
+    "depth": 0.35,
+    "logo": null,
+    "font": null,
+    "font_regular": null
+  },
+  "style": {
+    "number": 539,
+    "code": "135c",
+    "name": "Mesh gradient abstraction",
+    "poster_frame": 96,
+    "candidates": []
+  },
+  "graded": true,
+  "outputs": {
+    "16x9": {
+      "label": "Слайд, 16:9",
+      "video": "video/16x9.mp4",
+      "poster": "posters/16x9.png",
+      "width": 1920,
+      "height": 1080,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 22.04,
+      "bytes": 4419233,
+      "sha256": "01cd2d2c340aab6141bcfd7cc593a79d22e0b8c8fa7a0f590c179c1cb0756a0f"
+    },
+    "9x16": {
+      "label": "Сторис, 9:16",
+      "video": "video/9x16.mp4",
+      "poster": "posters/9x16.png",
+      "width": 1080,
+      "height": 1920,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 23.05,
+      "bytes": 4216942,
+      "sha256": "1bd5ad2b02ea3c2454b9741f8b4169d45343b855080c38bee5408b7ec5454562"
+    },
+    "1x1": {
+      "label": "Пост, 1:1",
+      "video": "video/1x1.mp4",
+      "poster": "posters/1x1.png",
+      "width": 1080,
+      "height": 1080,
+      "frames": 144,
+      "reframe": "native",
+      "render_s": 4.49,
+      "bytes": 2369326,
+      "sha256": "71a417aa1ebe3a0a91bdef55b29767fe6b6b4271bff4c7dc061aea4e89b4ed0b"
+    }
+  },
+  "extras": {
+    "loop": "video/loop_16x9.mp4",
+    "gif": "video/preview.gif"
+  },
+  "text": {
+    "16x9": {
+      "bbox": [
+        115,
+        435,
+        963,
+        975
+      ],
+      "text": "#0B0F14",
+      "title_px": 113,
+      "scrim": {
+        "alpha": 0.25,
+        "colour": "#FFFFFF"
+      }
+    },
+    "9x16": {
+      "bbox": [
+        81,
+        1128,
+        834,
+        1606
+      ],
+      "text": "#0B0F14",
+      "title_px": 99,
+      "scrim": null
+    },
+    "1x1": {
+      "bbox": [
+        76,
+        546,
+        760,
+        987
+      ],
+      "text": "#0B0F14",
+      "title_px": 91,
+      "scrim": {
+        "alpha": 0.25,
+        "colour": "#FFFFFF"
+      }
+    }
+  },
+  "timings": {
+    "style_s": 0.0,
+    "grade_s": 0.13,
+    "extras_s": 2.05,
+    "check_s": 3.16,
+    "total_s": 55.82
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "partner-webinar",
+  "title": "Запускаем новый тариф для малого бизнеса",
+  "subtitle": "14 февраля, 11:00",
+  "kicker": "Вебинар для партнёров",
+  "palette": [
+    "#2F5BFF",
+    "#7A3CFF"
+  ],
+  "style": 601,
+  "query": "",
+  "formats": [
+    "16x9",
+    "9x16",
+    "1x1"
+  ],
+  "quality": "draft",
+  "frames": 144,
+  "reframe": "native",
+  "focus": 0.5,
+  "depth": 0.35,
+  "logo": null,
+  "font": null,
+  "font_regular": null,
+  "norms": {}
+}
